@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: aliceblue;  
+    color: darkslategray;          
+    line-height: 1.6;
+}
+
+header {
+    background-color: dodgerblue; }
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: steelblue;  
+}
+
+main {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.proizvodi h1 {
+    margin-bottom: 40px;
+}
+
+.proizvodi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.proizvodi-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.proizvodi-card:hover {
+    transform: translateY(-5px);
+}
+
+.proizvodi-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.onama {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.onama-text {
+    margin: 25px 0 40px;
+}
+
+.onama-images {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.onama-images img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.lokacije {
+    text-align: left;
+    margin-top: 40px;
+}
+
+.lokacije h2 {
+    margin-top: 25px;
+}
+
+.kontakt {
+    max-width: 600px;
+    margin: auto;
+}
+
+.kontakt-text {
+    margin-bottom: 30px;
+}
+
+.kontakt-form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.kontakt-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.kontakt-form input,
+.kontakt-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid lightgray;
+}
+
+.kontakt-form input:focus,
+.kontakt-form select:focus {
+    border-color: dodgerblue;
+    outline: none;
+}
+
+.kontakt-form button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    background: dodgerblue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kontakt-form button:hover {
+    background: steelblue;
+}
+
+@media screen and (max-width: 800px) {
+    .left, .main, .right {
+        width: 100%;
+    }
+}
+
+.prednosti {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.prednosti h2 {
+    margin-bottom: 40px;
+}
+
+.prednosti-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.prednost-card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.prednost-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.prednost-card h3 {
+    color: dodgerblue;
+    margin-bottom: 12px;
+}
+
+.prednost-card p {
+    font-size: 15px;
+    color: darkslategray;
+    line-height: 1.5;
+    
